@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/sallust instead.
 module github.com/xmidt-org/sallust
 
 go 1.26
